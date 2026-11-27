@@ -12,7 +12,7 @@ Paulo Henrique de Oliveira · novembro de 2026
 |---|---|
 | **Parte teórica** (itens 1.1 a 1.6, ABNT) | https://docs.google.com/document/d/1kyjHY57vmSssNtIL4K1YIFGwLJHI6tXIwmIMNYr9-CE/edit |
 | **Artefatos da parte prática** (Notion, público) | https://vast-nation-404.notion.site/Pulso-Planejamento-de-Produto-425713d213aa816586abcbc26ffa626a |
-| **Prints dos artefatos** | pasta `prints/` deste repositório |
+| **Prints dos artefatos** | Apêndice A do documento acima |
 
 ---
 
@@ -111,21 +111,22 @@ Este é o teste que apliquei ao final, e é o que sugiro para avaliar a coerênc
 
 ---
 
-## Estrutura deste repositório
+## Onde estão os prints
 
-```
-README.md                      este arquivo
-prints/
-  p1-lean-canvas-a.jpg         canvas: problema, solução, proposta de valor
-  p2-lean-canvas-b.jpg         canvas: segmentos, métricas, vantagem, canais, custos, receita
-  p3-documento-mvp.jpg         as 7 funcionalidades que entram e as 6 que ficam fora
-  p4-roadmap-fases.jpg         as 4 fases com objetivo, entregáveis e critério de avanço
-  p5-matriz-riscos.jpg         os 8 riscos com severidade e responsável
-```
+Os cinco prints dos artefatos estão no **Apêndice A** do documento da parte teórica, em tamanho
+cheio e com legenda:
 
-Os prints saíram da página pública do Notion, no estado em que ela está na entrega. O roadmap
-aparece em tabela, e não na linha do tempo, porque a tabela mostra as quatro fases de uma vez; a
-linha do tempo está na página.
+| Figura | O que mostra |
+|---|---|
+| 1 | Lean Canvas: problema, solução e proposta de valor única |
+| 2 | Lean Canvas: segmentos, métricas-chave, vantagem injusta, canais, custos e receita |
+| 3 | Documento de MVP: as 7 funcionalidades que entram e as 6 que ficam fora |
+| 4 | Roadmap: as 4 fases com objetivo, entregáveis e critério de avanço |
+| 5 | Matriz de riscos: os 8 riscos com severidade e responsável |
+
+Saíram da página pública do Notion, no estado em que ela está na entrega. O roadmap aparece em
+tabela, e não na linha do tempo, porque a tabela mostra as quatro fases de uma vez; a linha do
+tempo está na página.
 
 ## Fontes
 
